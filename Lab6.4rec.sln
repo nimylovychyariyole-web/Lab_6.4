@@ -1,0 +1,24 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "Lab6.4rec", "Lab6.4rec\Lab6.4rec.vcxproj", "{5D1B9C73-3C3D-4F87-8D11-DA6B5F0B6401}"
+EndProject
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "Lab6.4recTest", "Lab6.4recTest\Lab6.4recTest.vcxproj", "{A74D47B2-3A58-47D5-9E7A-8C8DDF2D8E42}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|x64 = Debug|x64
+        Release|x64 = Release|x64
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {5D1B9C73-3C3D-4F87-8D11-DA6B5F0B6401}.Debug|x64.ActiveCfg = Debug|x64
+        {5D1B9C73-3C3D-4F87-8D11-DA6B5F0B6401}.Debug|x64.Build.0 = Debug|x64
+        {5D1B9C73-3C3D-4F87-8D11-DA6B5F0B6401}.Release|x64.ActiveCfg = Release|x64
+        {5D1B9C73-3C3D-4F87-8D11-DA6B5F0B6401}.Release|x64.Build.0 = Release|x64
+        {A74D47B2-3A58-47D5-9E7A-8C8DDF2D8E42}.Debug|x64.ActiveCfg = Debug|x64
+        {A74D47B2-3A58-47D5-9E7A-8C8DDF2D8E42}.Debug|x64.Build.0 = Debug|x64
+        {A74D47B2-3A58-47D5-9E7A-8C8DDF2D8E42}.Release|x64.ActiveCfg = Release|x64
+        {A74D47B2-3A58-47D5-9E7A-8C8DDF2D8E42}.Release|x64.Build.0 = Release|x64
+    EndGlobalSection
+EndGlobal
